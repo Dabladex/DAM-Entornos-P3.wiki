@@ -1,1 +1,2 @@
-sdasds
+Mejora 5: Calcular si el número es primo:
+Para esta mejora se crea un método 
