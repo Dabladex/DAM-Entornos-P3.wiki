@@ -1,2 +1,5 @@
 Mejora 7: Calcular la longitud de un nombre:
-Para esta mejora crear un metodo void llamado "longitudNombre" al que desde el main le pasamos un string, este método  
+Para esta mejora crear un metodo void llamado "longitudNombre" al que desde el main le pasamos un string, este método imprimirá por pantalla la longitud del string.
+
+Mejora 8: Escribir nombre en mayúsculas y minúsculas:
+Para esta mejora crear un metodo void llamado "mayusMinus" al que desde el main le pasamos un string, este método imprimirá por pantalla el string que le pasamos en mayúsculas y luego en minúsculas.
