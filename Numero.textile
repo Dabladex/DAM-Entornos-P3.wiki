@@ -1,5 +1,5 @@
 Mejora 5: Calcular si el número es primo:
-Para esta mejora se crea un método void que se llamará "calcularPrimo" al que le pasaré un numero tipo int. Dentro del método se creará una variable "numPrimo" para guardar el resultado y al final del método se imprimirá por pantalla.
+Para esta mejora se crea un método void que se llamará "calcularPrimo" al que le pasaré un numero tipo int. Al final del método se imprimirá por pantalla un mensaje diciendo si el número es primo o no.
 
 Mejora 6: Calcular factorial:
-Para esta mejora se crea un método void que se llamará "calcularFactorial" al que le pasaré un numero tipo int. Dentro del método se creará una variable "factorial" para guardar el resultado y al final del método se imprimirá por pantalla .
+Para esta mejora se crea un método void que se llamará "calcularFactorial" al que le pasaré un numero tipo int. Al final del método se imprimirá por pantalla el factorial del numero que se le haya pasado al metodo.
