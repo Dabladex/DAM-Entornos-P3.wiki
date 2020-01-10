@@ -1,2 +1,11 @@
-mejora 1: Calcular el número máximo de un Array.
-Para ello se creará un método de tipo int que desde el main le pasaremos el array con los números. En el método se creará una variable de tipo int con el nombre "numeroMax" que será de la cual se haga el return. El metodo se llamará "calcularMaximo".
+Mejora 1: Calcular el número máximo de un Array:
+Para ello se creará un método de tipo int que desde el main le pasaremos el array con los números. En el método se creará una variable de tipo int con el nombre "numeroMax" con el valor inicial de cero, que será de la cual se haga el return. El método se llamará "calcularMaximo".
+
+Mejora 2: Calcular el número mio:
+Para ello se creará un método de tipo int que desde el main le pasaremos el array con los números. En el método se creará una variable de tipo int con el nombre "numeroMin" con el valor inicial de cero, que será de la cual se haga el return. El método se llamará "calcularMinimo".
+
+Mejora 3: Calcular la mediana:
+Para ello se creará un método de tipo int que desde el main le pasaremos el array con los números. En el método se creará una variable de tipo int con el nombre "Mediana" con el valor inicial de cero, que será de la cual se haga el return. El método se llamará "calcularMediana".
+
+Mejora 4: Calcular la media:
+Para ello se creará un método de tipo int que desde el main le pasaremos el array con los números. En el método se creará una variable de tipo int con el nombre "Media" con el valor inicial de cero, que será de la cual se haga el return. El método se llamará "calcularMedia".
