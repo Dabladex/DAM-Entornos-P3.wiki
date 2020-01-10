@@ -1,0 +1,2 @@
+Mejora 7: Calcular la longitud de un nombre:
+Para esta mejora crear un metodo void llamado "longitudNombre" al que desde el main le pasamos un string, este método  
