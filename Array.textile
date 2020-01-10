@@ -1,11 +1,11 @@
 Mejora 1: Calcular el número máximo de un Array:
-Para ello se creará un método de tipo void que desde el main le pasaremos el array con los números. En el método se creará una variable de tipo int con el nombre "numeroMax" que se imprimirá al final del método. El método se llamará "calcularMaximo".
+Para ello se creará un método de tipo void que desde el main le pasaremos el array con los números. En el método se creará una variable de tipo int con el nombre "numeroMax", al final del método imprimir la variable con un mensaje al gusto. El método se llamará "calcularMaximo".
 
 Mejora 2: Calcular el número mínimo:
-Para ello se creará un método de tipo void que desde el main le pasaremos el array con los números. En el método se creará una variable de tipo int con el nombre "numeroMin" que se imprimirá al final del método. El método se llamará "calcularMinimo".
+Para ello se creará un método de tipo void que desde el main le pasaremos el array con los números. En el método se creará una variable de tipo int con el nombre "numeroMin" al final del método imprimir la variable con un mensaje al gusto. El método se llamará "calcularMinimo".
 
 Mejora 3: Calcular la mediana:
-Para ello se creará un método de tipo int que desde el main le pasaremos el array con los números. En el método se creará una variable de tipo int con el nombre "Mediana" que se imprimirá al final del método. El método se llamará "calcularMediana".
+Para ello se creará un método de tipo int que desde el main le pasaremos el array con los números. En el método se creará una variable de tipo int con el nombre "Mediana" al final del método imprimir la variable con un mensaje al gusto. El método se llamará "calcularMediana".
 
 Mejora 4: Calcular la media:
-Para ello se creará un método de tipo int que desde el main le pasaremos el array con los números. En el método se creará una variable de tipo int con el nombre "Media" cque se imprimirá al final del método. El método se llamará "calcularMedia".
+Para ello se creará un método de tipo int que desde el main le pasaremos el array con los números. En el método se creará una variable de tipo int con el nombre "Media" al final del método imprimir la variable con un mensaje al gusto. El método se llamará "calcularMedia".
