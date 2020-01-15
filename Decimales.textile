@@ -1,0 +1,2 @@
+mejora 10: Redondear número al alza:
+para esta mejora crear un método void llamado "redondear" al que yo le paso un numero tipo float y que lo imprima por pantalla ya redondeado.
