@@ -1,5 +1,5 @@
 mejora 10: Redondear número al alza:
-para esta mejora crear un método void llamado "redondear" al que yo le paso un numero tipo float y que lo imprima por pantalla ya redondeado.
+para esta mejora crear un método void llamado "redondear" al que yo le paso un numero tipo double y que lo imprima por pantalla ya redondeado.
 
 mejora 11: Eliminar los decimales del número:
-para esta mejora crear un método void llamado "eliminarDecimal" al que yo le paso un numero tipo float y que lo imprima por pantalla sin los decimales.
+para esta mejora crear un método void llamado "eliminarDecimal" al que yo le paso un numero tipo double y que lo imprima por pantalla sin los decimales.
